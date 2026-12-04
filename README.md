@@ -9,7 +9,7 @@ Website: [**Rc-W024.github.io**](https://Rc-W024.github.io)
 - Homepage corresponds to [`index.html`](https://github.com/Rc-W024/Rc-W024.github.io/blob/main/index.html)
 - The path to logos & avatar is `images/...`
 - The path of the page attachments is `pub/...`
-- Many thanks to *RevolverMaps* and [*ClustrMaps*](https://clustrmaps.com/) for their service.
+- Now: [*Map My Visitors*](https://mapmyvisitors.com/). Many thanks to *RevolverMaps* and [*ClustrMaps*](https://clustrmaps.com/) for their service.
 
 ## Backup
 - Reserved space for later web data migration or archiving
